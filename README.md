@@ -164,4 +164,4 @@ Real retail data is messy, so the generator introduces realistic problems, and t
 
 ---
 
-**Author:** [Your name] · Master of Data Science & Innovation, University of Technology Sydney · [LinkedIn URL] · [Email]
+**Author:** Chandan S Hegde (Roy) · Master of Data Science & Innovation, University of Technology Sydney · www.linkedin.com/in/royhegde · chandanhegde09@outlook.com
