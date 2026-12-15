@@ -1,0 +1,43 @@
+{
+  "name": "SparkPoint Electronics",
+  "dataColors": [
+    "#1B2A4A",
+    "#E8622C",
+    "#2FA6A0",
+    "#F2B134",
+    "#6C7A96",
+    "#8E4B99",
+    "#3E8E7E",
+    "#C4443B"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B2A4A",
+  "tableAccent": "#E8622C",
+  "good": "#2FA6A0",
+  "neutral": "#F2B134",
+  "bad": "#C4443B",
+  "maximum": "#E8622C",
+  "center": "#F2B134",
+  "minimum": "#C4443B",
+  "null": "#C7CCD6",
+  "textClasses": {
+    "callout": { "fontSize": 32, "color": "#1B2A4A" },
+    "title": { "fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#1B2A4A" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1B2A4A" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#5B6472" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#1B2A4A" } }, "fontSize": 28 }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#5B6472" } }, "fontSize": 11 }]
+      }
+    }
+  }
+}
